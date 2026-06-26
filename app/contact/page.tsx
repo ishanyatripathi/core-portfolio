@@ -114,7 +114,7 @@ export default function ContactPage() {
             style={{ marginTop:56,display:'flex',gap:24,paddingTop:40,borderTop:'1px solid rgba(255,255,255,0.06)' }}>
             {[
               { label:'GitHub', href:'https://github.com/ishanyatripathi' },
-              { label:'LinkedIn', href:'https://linkedin.com/ishanyatripathi' },
+              { label:'LinkedIn', href:'https://www.linkedin.com/in/ishanyatripathi/' },
               { label:'Email', href:'mailto:ishanya.tripathi15@gmail.com' },
             ].map((l,i) => (
               <a key={i} href={l.href} target="_blank" rel="noopener noreferrer"
