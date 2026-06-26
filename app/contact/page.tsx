@@ -113,9 +113,9 @@ export default function ContactPage() {
           <motion.div initial={{ opacity:0 }} animate={{ opacity:1 }} transition={{ delay:0.7 }}
             style={{ marginTop:56,display:'flex',gap:24,paddingTop:40,borderTop:'1px solid rgba(255,255,255,0.06)' }}>
             {[
-              { label:'GitHub', href:'https://github.com' },
-              { label:'LinkedIn', href:'https://linkedin.com' },
-              { label:'Email', href:'mailto:ishanya@example.com' },
+              { label:'GitHub', href:'https://github.com/ishanyatripathi' },
+              { label:'LinkedIn', href:'https://linkedin.com/ishanyatripathi' },
+              { label:'Email', href:'mailto:ishanya.tripathi15@gmail.com' },
             ].map((l,i) => (
               <a key={i} href={l.href} target="_blank" rel="noopener noreferrer"
                 style={{ fontSize:'0.8rem',color:'var(--text-tertiary)',textDecoration:'none',
